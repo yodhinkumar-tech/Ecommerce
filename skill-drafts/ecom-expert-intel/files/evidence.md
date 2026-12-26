@@ -1,6 +1,6 @@
 # Claims collected from practitioners
 
-Collected 26 December 2026. Paraphrased. Most of these people sell the service they recommend, and their results are self-reported and selected. Treat every result as an idea to test. No Instagram audio was transcribed in this round.
+Collected 26 December 2026. Paraphrased. Most of these people sell the service they recommend, and their results are self-reported and selected. Treat every result as an idea to test. No Instagram audio was transcribed in this round. "Basis for the words" says where the words came from. This table does not record which pages were fully opened, so reopen a source before relying on it.
 
 | Id | Claim | Who, date | Basis for the words | Link |
 |---|---|---|---|---|

@@ -41,15 +41,15 @@ A finding from `ecom-cro-audit` keeps its own tags. Treat "Creator test" and "Cr
 
 **Contribution** (effect on profit after product, delivery, fees, returns and marketing)
 First choose the type:
-- *Money per order* (price, discount, fee, delivery, returns): use the calculator and the cut-offs below.
-- *Number of orders* (checkout, information, trust, search): you cannot size this from outside. Rate it Medium at most, or High only with owner funnel data or a fault that stops purchase.
+- *Money per order* (price, discount, fee, delivery, returns): work it out line by line and use the cut-offs below.
+- *Number of orders* (checkout, information, trust, search): you cannot size this from outside, so rate it Unknown. Two exceptions: with owner funnel data, use the cut-offs below; for a fault that stops purchase, rate it High.
 
 Add the basis in brackets: (owner), (visible prices), (assumed costs) or (order numbers). If two apply, show the weaker. If one row mixes strong and weak evidence, rate the weaker part. High with assumed costs is allowed only if the low and high cases give the same decision. Write the basis in the table, because an assumed High is weaker than an owner High.
 
 - High: stops a loss on orders now being sold, or changes contribution on the main product or channel by about 5% of price or more.
 - Medium: about 1% to 5% of price on the main product or channel, or 5% or more on a smaller one.
 - Low: less than that.
-- Unknown: no basis. State the figure needed. In the sort, Unknown sits below High and Medium and above Low. If most of the list is Unknown, say that the order is provisional and ask for the one figure that would settle the most rows.
+- Unknown: no basis to size it, including most fixes to information, trust or search. State the figure needed. In the sort, Unknown sits below High and Medium and above Low. If most of the list is Unknown, say that the order is provisional and ask for the one figure that would settle the most rows.
 These cut-offs are working rules, not research findings.
 
 **Reach**

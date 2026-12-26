@@ -1,6 +1,6 @@
 # Listing, live and affiliate checks
 
-## Listing (best five products)
+## Listing (each product in scope)
 1. Title starts with what it is, main feature, size or quantity, in words buyers use.
 2. First image shows the product clearly at phone size and follows the platform's image rules.
 3. Images answer size, contents, use, material or ingredients, and result to expect.
